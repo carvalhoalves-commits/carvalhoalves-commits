@@ -1,0 +1,13 @@
+# Rafael Carvalho-Alves
+
+Advogado com atuação nos Tribunais Superiores, com ênfase em recursos processuais, em Feira de Santana/BA e Brasília/DF.
+
+Publico aqui ferramentas jurídicas de código aberto desenvolvidas com a ajuda do **Grok**.
+
+## Projetos
+
+- **[prazos-cpc](https://github.com/carvalhoalves-commits/prazos-cpc)**: cálculo de prazos processuais cíveis do CPC/2015 em dias úteis, com feriados nacionais, recesso forense (art. 220) e prazo em dobro.
+
+## Contato
+
+- X: [@carvalhoalves](https://x.com/carvalhoalves)
