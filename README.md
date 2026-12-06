@@ -1,16 +1,20 @@
 # Rafael Carvalho-Alves
 
-Advogado com atuação nos Tribunais Superiores, com ênfase em recursos processuais, em Feira de Santana/BA e Brasília/DF.
+Brazilian lawyer practicing before the **Superior Courts** (appeals and procedural remedies), based in Feira de Santana/BA and Brasília/DF. I build **open-source legal & financial tools with Grok (xAI)**: the boring, high-stakes parts of a law practice turned into tested code.
 
-Publico aqui ferramentas jurídicas de código aberto desenvolvidas com a ajuda do **Grok**.
+| Project | What it does | Grok / xAI API |
+|---|---|---|
+| **[prazos-cpc](https://github.com/carvalhoalves-commits/prazos-cpc)** · [**live web app**](https://carvalhoalves-commits.github.io/prazos-cpc/) | Civil-procedure deadline calculator (CPC/2015): business days, forensic recess, national/state/municipal holidays. Python + JS, 400+ automated checks. | Built with Grok; deadline engine for the tools below |
+| **[intimacoes-grok](https://github.com/carvalhoalves-commits/intimacoes-grok)** | Reads court notices (DJEN/PJe), extracts parties, order, deadline and legal basis as JSON, validates the CNJ number and computes the due date. | `grok-4.7`, JSON mode |
+| **[processo-pdf-grok](https://github.com/carvalhoalves-commits/processo-pdf-grok)** | Audits full case-file PDFs: page/ID gaps, duplicates, OCR, index of pleadings, summary citing ID and page. | `grok-4.7`, Structured Outputs (JSON Schema) |
+| **[fatos-relevantes-grok](https://github.com/carvalhoalves-commits/fatos-relevantes-grok)** | Material-fact filings of B3 companies from CVM open data → summary, event type, shareholder impact. | `grok-4.7`, JSON mode |
 
-## Projetos
+Every Grok project has an **offline/mock mode** and fictitious examples, so you can run it in 30 seconds without an API key. CI runs on every push.
 
-- **[prazos-cpc](https://github.com/carvalhoalves-commits/prazos-cpc)**: cálculo de prazos processuais cíveis do CPC/2015 em dias úteis, com feriados nacionais, recesso forense (art. 220) e prazo em dobro. [Use no navegador](https://carvalhoalves-commits.github.io/prazos-cpc/).
-- **[intimacoes-grok](https://github.com/carvalhoalves-commits/intimacoes-grok)**: lê o texto de intimações e publicações (DJEN, PJe), extrai os dados com a API do Grok, confere o número CNJ e calcula o vencimento com o prazos-cpc.
-- **[fatos-relevantes-grok](https://github.com/carvalhoalves-commits/fatos-relevantes-grok)**: busca fatos relevantes de companhias da B3 nos dados abertos da CVM e pede à API do Grok um resumo, o tipo do evento e o possível impacto para o acionista.
-- **[processo-pdf-grok](https://github.com/carvalhoalves-commits/processo-pdf-grok)**: lê o processo integral em PDF, confere a sequência das folhas e os IDs do PJe (Num./ID), monta o índice das peças e pede à API do Grok um resumo com citação de páginas e IDs.
+**Design rule:** the LLM reads and extracts; deterministic, tested code counts deadlines and checks numbers; the lawyer reviews.
 
-## Contato
+---
 
-- X: [@carvalhoalves](https://x.com/carvalhoalves)
+**PT-BR:** Advogado nos Tribunais Superiores (recursos processuais), em Feira de Santana/BA e Brasília/DF. Ferramentas jurídicas e financeiras de código aberto feitas com o Grok.
+
+X: [@carvalhoalves](https://x.com/carvalhoalves)
